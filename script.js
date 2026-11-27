@@ -20,6 +20,24 @@ navigation.querySelectorAll('a').forEach((link) => {
     });
 });
 
+// Los enlaces a secciones saltan de inmediato y compensan la cabecera fija.
+// Así no dependen del desplazamiento animado o de una hoja de estilos en caché.
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (!target) return;
+
+        event.preventDefault();
+        target.classList.add('visible');
+        target.querySelectorAll('.reveal').forEach((element) => element.classList.add('visible'));
+
+        const headerHeight = header?.offsetHeight || 0;
+        const targetTop = target.getBoundingClientRect().top + window.scrollY - headerHeight;
+        window.scrollTo({ top: targetTop, left: 0, behavior: 'instant' });
+        history.replaceState(null, '', link.getAttribute('href'));
+    });
+});
+
 const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
         if (entry.isIntersecting) {

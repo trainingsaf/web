@@ -109,7 +109,8 @@
 @media(max-width:720px){.product-hero{display:block;min-height:auto;padding-bottom:70px}.product-brandline{margin-bottom:2rem}.product-hero h1{font-size:clamp(3.5rem,16vw,5rem)}.product-hero-media{margin:4rem -75vw 0 0}.product-hero-media img{min-width:820px}.product-manifesto h2,.product-tour-heading h2,.product-operations-heading h2,.product-cta h2{font-size:3.2rem}.product-tour-heading{margin-bottom:4rem}.product-feature{margin-bottom:5rem}.product-feature-copy{padding-left:1rem}.product-feature figure{margin-right:-24px}.product-feature figure img{width:calc(100% + 24px)}.operations-grid{grid-template-columns:1fr}.operations-grid article{min-height:280px}.product-cta{grid-template-columns:1fr;gap:2rem;text-align:center}.product-cta-icon img{width:180px}.product-cta .eyebrow span{display:none}.product-cta-copy>p:not(.eyebrow){margin-left:auto;margin-right:auto}.product-cta .button{width:100%}}
 
 /* Respuesta inmediata y tarjeta CoachDirector completamente interactiva. */
-html{scroll-behavior:auto}
+html{scroll-behavior:auto!important}
+[id]{scroll-margin-top:74px}
 .tools-card-link{cursor:pointer}
 .tools-card-link:focus-visible{outline:3px solid var(--lime);outline-offset:4px;background:var(--lime);color:var(--ink)}
 .tools-card-link:focus-visible>p{color:#354039}
