@@ -114,3 +114,13 @@ html{scroll-behavior:auto!important}
 .tools-card-link{cursor:pointer}
 .tools-card-link:focus-visible{outline:3px solid var(--lime);outline-offset:4px;background:var(--lime);color:var(--ink)}
 .tools-card-link:focus-visible>p{color:#354039}
+
+/* Modo de composición ligera: evita filtros y animaciones costosas en Safari. */
+.site-header.scrolled,.metric-card{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.site-header.scrolled{background:#101512}
+.reveal,.reveal.visible{opacity:1;transform:none;transition:none}
+.hero-glow{background:radial-gradient(circle,rgba(22,217,145,.13),transparent 68%);filter:none;opacity:1}
+.product-hero-glow{background:radial-gradient(circle,rgba(22,217,145,.12),transparent 68%);filter:none;opacity:1}
+.product-hero-media:before{background:radial-gradient(circle,rgba(22,217,145,.12),transparent 68%);filter:none}
+.product-cta:before{background:radial-gradient(circle,rgba(22,217,145,.12),transparent 68%);filter:none;opacity:1}
+.product-feature figure img,.product-hero-media img{height:auto}

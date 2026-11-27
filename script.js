@@ -38,16 +38,9 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
     });
 });
 
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-        }
-    });
-}, { threshold: 0.12 });
-
-document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
+// El contenido se muestra directamente para evitar recomposición y retrasos
+// durante desplazamientos largos, especialmente en Safari.
+document.querySelectorAll('.reveal').forEach((element) => element.classList.add('visible'));
 document.querySelector('[data-year]').textContent = new Date().getFullYear();
 
 // Añade el número con prefijo internacional, sin espacios ni el símbolo +.
