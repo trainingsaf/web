@@ -124,3 +124,14 @@ html{scroll-behavior:auto!important}
 .product-hero-media:before{background:radial-gradient(circle,rgba(22,217,145,.12),transparent 68%);filter:none}
 .product-cta:before{background:radial-gradient(circle,rgba(22,217,145,.12),transparent 68%);filter:none;opacity:1}
 .product-feature figure img,.product-hero-media img{height:auto}
+
+/* Navegación común en todas las páginas. */
+.site-navigation{gap:clamp(.8rem,1.35vw,1.35rem);font-size:.78rem;font-weight:700;letter-spacing:.025em;white-space:nowrap}
+@media(max-width:920px){.menu-button{display:block;position:relative;z-index:2}.site-navigation{position:fixed;inset:0;background:var(--ink);padding:100px 24px 35px;flex-direction:column;align-items:stretch;gap:0;white-space:normal;transform:translateX(100%);transition:transform .25s}.site-navigation.open{transform:none}.site-navigation a{padding:.7rem 0;border-bottom:1px solid var(--line);font:700 1.55rem/1.15 Manrope,sans-serif}.site-navigation .nav-cta{border:0;border-bottom:1px solid var(--line);color:var(--lime)}}
+
+/* Acceso directo a WhatsApp, sin animaciones que afecten al desplazamiento. */
+.whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:45;width:58px;height:58px;display:grid;place-items:center;border:2px solid rgba(255,255,255,.9);border-radius:50%;background:#25d366;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:transform .15s,background .15s}
+.whatsapp-float:hover{transform:translateY(-2px);background:#1fbd5a}
+.whatsapp-float:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.whatsapp-float svg{width:32px;height:32px;display:block;fill:currentColor}
+@media(max-width:720px){.whatsapp-float{right:16px;bottom:16px;width:54px;height:54px}.whatsapp-float svg{width:29px;height:29px}}
