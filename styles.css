@@ -140,3 +140,9 @@ html{scroll-behavior:auto!important}
 .operations-grid article{transition:background-color .18s,color .18s,border-color .18s}
 .operations-grid article>span,.operations-grid article p{transition:color .18s,border-color .18s}
 @media(hover:hover){.operations-grid article:hover{background:var(--lime);color:var(--ink);border-color:rgba(16,21,18,.24)}.operations-grid article:hover>span{color:var(--ink);border-color:rgba(16,21,18,.45)}.operations-grid article:hover p{color:#354039}}
+
+/* Enlaces sociales comunes en ambos pies de página. */
+footer .footer-links{display:flex;align-items:center;gap:1.25rem}
+.footer-links a{display:inline-flex;align-items:center;gap:.45rem;font-weight:700;letter-spacing:.04em}
+.footer-links svg{width:18px;height:18px;display:block;fill:currentColor;flex:0 0 auto}
+.footer-links a:hover{color:var(--lime)}
